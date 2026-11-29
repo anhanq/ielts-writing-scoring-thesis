@@ -1,0 +1,16 @@
+.env
+.env.*
+.venv*/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.zip
+*.xlsx
+*PRIVATE*
+/data/*
+!/data/synthetic/
+/data/synthetic/*
+!/data/synthetic/train.jsonl
+!/data/synthetic/arm_b_ids.txt
+/experiments/
+/archive/
