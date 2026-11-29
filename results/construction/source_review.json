@@ -1,0 +1,298 @@
+{
+  "E01": {
+    "n": 288,
+    "sources": {
+      "ielts_center_1": 115,
+      "ielts_center_2": 15,
+      "ielts_center_3": 40,
+      "ielts_center_4": 118
+    },
+    "authorship": {
+      "learner_essay": 273,
+      "teacher_essay": 15
+    },
+    "label_type": {
+      "exact": 288
+    },
+    "criterion_scale": {
+      "half_band": 115,
+      "whole_band": 173
+    },
+    "underlength": 97
+  },
+  "E02": {
+    "count": 52,
+    "band_counts": {
+      "4.0": 6,
+      "4.5": 1,
+      "5.0": 5,
+      "5.5": 4,
+      "6.0": 9,
+      "6.5": 7,
+      "7.0": 12,
+      "7.5": 7,
+      "8.0": 1
+    }
+  },
+  "E03": {
+    "source_prompt_ids": 144,
+    "active_canonical_prompts": 118,
+    "external_prompts": 64,
+    "prompt_review": {
+      "verified_records": 118,
+      "accepted_records": 110,
+      "revised_records": 8
+    },
+    "field_agreement": [
+      {
+        "field": "question_type",
+        "records": 118,
+        "matches": 118,
+        "revisions": 0,
+        "agreement": 1.0
+      },
+      {
+        "field": "primary_topic",
+        "records": 118,
+        "matches": 113,
+        "revisions": 5,
+        "agreement": 0.9576271186440678
+      },
+      {
+        "field": "required_tasks",
+        "records": 118,
+        "matches": 115,
+        "revisions": 3,
+        "agreement": 0.9745762711864406
+      },
+      {
+        "field": "stance_requirement",
+        "records": 118,
+        "matches": 118,
+        "revisions": 0,
+        "agreement": 1.0
+      }
+    ]
+  },
+  "E04": {
+    "n": 4429,
+    "essays": 262,
+    "agreement": {
+      "revise": 1023,
+      "accept": 3406
+    },
+    "quote_placement": {
+      "well_placed": 3935,
+      "supports_but_elsewhere": 399,
+      "does_not_support": 95
+    },
+    "down": 829,
+    "up": 194,
+    "blank_rows_excluded": 2,
+    "matches_all_original_review_rows": true,
+    "features": [
+      {
+        "feature": "TR1",
+        "n": 257,
+        "accept": 135,
+        "revise": 122,
+        "down": 122,
+        "up": 0,
+        "well_placed": 237
+      },
+      {
+        "feature": "TR2",
+        "n": 257,
+        "accept": 138,
+        "revise": 119,
+        "down": 118,
+        "up": 1,
+        "well_placed": 243
+      },
+      {
+        "feature": "TR3",
+        "n": 257,
+        "accept": 199,
+        "revise": 58,
+        "down": 58,
+        "up": 0,
+        "well_placed": 247
+      },
+      {
+        "feature": "TR4",
+        "n": 257,
+        "accept": 223,
+        "revise": 34,
+        "down": 11,
+        "up": 23,
+        "well_placed": 230
+      },
+      {
+        "feature": "TR5",
+        "n": 257,
+        "accept": 243,
+        "revise": 14,
+        "down": 14,
+        "up": 0,
+        "well_placed": 244
+      },
+      {
+        "feature": "CC1",
+        "n": 262,
+        "accept": 189,
+        "revise": 73,
+        "down": 69,
+        "up": 4,
+        "well_placed": 218
+      },
+      {
+        "feature": "CC2",
+        "n": 262,
+        "accept": 207,
+        "revise": 55,
+        "down": 46,
+        "up": 9,
+        "well_placed": 238
+      },
+      {
+        "feature": "CC3",
+        "n": 262,
+        "accept": 228,
+        "revise": 34,
+        "down": 28,
+        "up": 6,
+        "well_placed": 240
+      },
+      {
+        "feature": "CC4",
+        "n": 262,
+        "accept": 171,
+        "revise": 91,
+        "down": 85,
+        "up": 6,
+        "well_placed": 228
+      },
+      {
+        "feature": "LR1",
+        "n": 262,
+        "accept": 222,
+        "revise": 40,
+        "down": 37,
+        "up": 3,
+        "well_placed": 214
+      },
+      {
+        "feature": "LR2",
+        "n": 262,
+        "accept": 218,
+        "revise": 44,
+        "down": 40,
+        "up": 4,
+        "well_placed": 237
+      },
+      {
+        "feature": "LR3",
+        "n": 262,
+        "accept": 206,
+        "revise": 56,
+        "down": 36,
+        "up": 20,
+        "well_placed": 230
+      },
+      {
+        "feature": "LR4",
+        "n": 262,
+        "accept": 202,
+        "revise": 60,
+        "down": 48,
+        "up": 12,
+        "well_placed": 190
+      },
+      {
+        "feature": "GRA1",
+        "n": 262,
+        "accept": 231,
+        "revise": 31,
+        "down": 22,
+        "up": 9,
+        "well_placed": 246
+      },
+      {
+        "feature": "GRA2",
+        "n": 262,
+        "accept": 190,
+        "revise": 72,
+        "down": 36,
+        "up": 36,
+        "well_placed": 229
+      },
+      {
+        "feature": "GRA3",
+        "n": 262,
+        "accept": 199,
+        "revise": 63,
+        "down": 29,
+        "up": 34,
+        "well_placed": 248
+      },
+      {
+        "feature": "GRA4",
+        "n": 262,
+        "accept": 205,
+        "revise": 57,
+        "down": 30,
+        "up": 27,
+        "well_placed": 216
+      }
+    ]
+  },
+  "E05": {
+    "n": 1023,
+    "taxonomy_status": {
+      "official": 770,
+      "candidate": 193,
+      "outside_v2_registry": 60
+    },
+    "issue_codes": {
+      "paragraph_role_failure": 105,
+      "template_dependence_assessment": 61,
+      "task_coverage_gap": 180,
+      "position_development_gap": 116,
+      "progression_lapse": 103,
+      "cohesion_reference_failure": 77,
+      "out_of_pilot_scope": 60,
+      "grammatical_control_gap": 193,
+      "lexical_control_gap": 128
+    },
+    "human_verified": {
+      "true": 1023
+    }
+  },
+  "E06": {
+    "label_count": 4429,
+    "essay_count": 262,
+    "complete_17_feature_seeds": 257,
+    "candidate_full_seeds": 181,
+    "criterion_records": 1043,
+    "criterion_profiles": 479,
+    "profile_evidence": {
+      "observed": 109,
+      "observed_thin": 370
+    },
+    "context_profiles": 747,
+    "context_evidence": {
+      "observed_thin": 687,
+      "observed": 60
+    },
+    "full_seed_evidence": {
+      "incomplete": 5,
+      "observed_thin": 257
+    },
+    "selection_cautions": {
+      "incomplete_17_feature_seed": 5,
+      "off_topic_case": 5,
+      "underlength_case": 80,
+      "unresolved_TR5_D12": 1
+    }
+  }
+}

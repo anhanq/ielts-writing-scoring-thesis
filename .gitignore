@@ -14,3 +14,9 @@ __pycache__/
 !/data/synthetic/arm_b_ids.txt
 /experiments/
 /archive/
+/research/data/
+/research/experiments/
+/research/archive/
+/research/output/
+/research/cambridge_ielts/data/
+.ipynb_checkpoints/

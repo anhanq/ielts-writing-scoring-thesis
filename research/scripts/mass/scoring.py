@@ -19,6 +19,7 @@ class ScoringBatch:
     ids: tuple[str, ...] | None = None
     protocol_name: str | None = None
     chat_prompt: str | None = None
+    exported_protocol: str | None = "blind/TASK2_PROTOCOL.txt"
 
     def packet(self, run, *, prepare=False):
         ids = self.ids
@@ -28,7 +29,7 @@ class ScoringBatch:
 
         rows, entries, digest = gemini_batch.packet(
             run, prepare=prepare, source_dir=self.source, ids=ids,
-            exported_protocol="blind/TASK2_PROTOCOL.txt",
+            exported_protocol=self.exported_protocol,
         )
         if prepare:
             protocol = self.protocol_name or f"TASK2_PROTOCOL_{ids[0]}_{ids[-1]}.txt"

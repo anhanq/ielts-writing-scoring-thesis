@@ -1,0 +1,287 @@
+{
+  "E10": {
+    "TR": {
+      "n": 10,
+      "mae": 0.35,
+      "bias": -0.35,
+      "exact": 5,
+      "within_half": 8
+    },
+    "CC": {
+      "n": 10,
+      "mae": 0.2,
+      "bias": -0.2,
+      "exact": 6,
+      "within_half": 10
+    },
+    "LR": {
+      "n": 10,
+      "mae": 0.2,
+      "bias": -0.2,
+      "exact": 6,
+      "within_half": 10
+    },
+    "GRA": {
+      "n": 10,
+      "mae": 0.25,
+      "bias": -0.25,
+      "exact": 5,
+      "within_half": 10
+    },
+    "mean": {
+      "n": 10,
+      "mae": 0.25,
+      "bias": -0.25,
+      "exact": 3,
+      "within_half": 8
+    },
+    "derived": {
+      "n": 10,
+      "mae": 0.25,
+      "bias": -0.25,
+      "exact": 5,
+      "within_half": 10
+    }
+  },
+  "E14": {
+    "n_unique_essays": 30,
+    "n_criterion_observations": 120,
+    "metrics": {
+      "TR": {
+        "n": 30,
+        "mae": 0.15,
+        "bias_claude_minus_examiner": -0.11666666666666667,
+        "exact_count": 21,
+        "exact_rate": 0.7,
+        "within_0_5_count": 30,
+        "within_0_5_rate": 1.0,
+        "claude_higher_count": 1,
+        "claude_lower_count": 8
+      },
+      "CC": {
+        "n": 30,
+        "mae": 0.08333333333333333,
+        "bias_claude_minus_examiner": -0.016666666666666666,
+        "exact_count": 25,
+        "exact_rate": 0.8333333333333334,
+        "within_0_5_count": 30,
+        "within_0_5_rate": 1.0,
+        "claude_higher_count": 2,
+        "claude_lower_count": 3
+      },
+      "LR": {
+        "n": 30,
+        "mae": 0.3,
+        "bias_claude_minus_examiner": -0.26666666666666666,
+        "exact_count": 14,
+        "exact_rate": 0.4666666666666667,
+        "within_0_5_count": 28,
+        "within_0_5_rate": 0.9333333333333333,
+        "claude_higher_count": 1,
+        "claude_lower_count": 15
+      },
+      "GRA": {
+        "n": 30,
+        "mae": 0.15,
+        "bias_claude_minus_examiner": -0.15,
+        "exact_count": 22,
+        "exact_rate": 0.7333333333333333,
+        "within_0_5_count": 29,
+        "within_0_5_rate": 0.9666666666666667,
+        "claude_higher_count": 0,
+        "claude_lower_count": 8
+      },
+      "task2_mean_raw": {
+        "n": 30,
+        "mae": 0.17083333333333334,
+        "bias_claude_minus_examiner": -0.1375,
+        "exact_count": 10,
+        "exact_rate": 0.3333333333333333,
+        "within_0_5_count": 29,
+        "within_0_5_rate": 0.9666666666666667,
+        "claude_higher_count": 2,
+        "claude_lower_count": 18
+      },
+      "task2_overall_derived": {
+        "n": 30,
+        "mae": 0.25,
+        "bias_claude_minus_examiner": -0.18333333333333332,
+        "exact_count": 16,
+        "exact_rate": 0.5333333333333333,
+        "within_0_5_count": 29,
+        "within_0_5_rate": 0.9666666666666667,
+        "claude_higher_count": 2,
+        "claude_lower_count": 12
+      },
+      "pooled_components": {
+        "n": 120,
+        "mae": 0.17083333333333334,
+        "bias_claude_minus_examiner": -0.1375,
+        "exact_count": 82,
+        "exact_rate": 0.6833333333333333,
+        "within_0_5_count": 117,
+        "within_0_5_rate": 0.975,
+        "claude_higher_count": 4,
+        "claude_lower_count": 34
+      }
+    }
+  },
+  "E19": {
+    "model_n": 150,
+    "examiner_n": 66,
+    "weighted_agreement": {
+      "actual_examiner_n": 66,
+      "represented_n": 150.0,
+      "component_mae": 0.3336111111111111,
+      "component_signed_bias_model_minus_examiner": -0.29694444444444446,
+      "raw_component_mean_mae": 0.32361111111111107,
+      "exact_component_fraction": 0.4336111111111111,
+      "within_half_component_fraction": 0.8991666666666667,
+      "study_rounded_band_exact_fraction": 0.4533333333333333,
+      "study_rounded_band_within_half_fraction": 0.948888888888889,
+      "criteria": {
+        "TR": {
+          "mae": 0.3661111111111111,
+          "bias_model_minus_examiner": -0.335,
+          "exact_fraction": 0.41555555555555557,
+          "within_half_fraction": 0.8522222222222222,
+          "gap_at_least_one_fraction": 0.14777777777777779
+        },
+        "CC": {
+          "mae": 0.22166666666666668,
+          "bias_model_minus_examiner": -0.1927777777777778,
+          "exact_fraction": 0.6544444444444445,
+          "within_half_fraction": 0.9022222222222223,
+          "gap_at_least_one_fraction": 0.09777777777777777
+        },
+        "LR": {
+          "mae": 0.4338888888888889,
+          "bias_model_minus_examiner": -0.39166666666666666,
+          "exact_fraction": 0.2733333333333333,
+          "within_half_fraction": 0.8588888888888889,
+          "gap_at_least_one_fraction": 0.14111111111111113
+        },
+        "GRA": {
+          "mae": 0.31277777777777777,
+          "bias_model_minus_examiner": -0.2683333333333333,
+          "exact_fraction": 0.3911111111111111,
+          "within_half_fraction": 0.9833333333333333,
+          "gap_at_least_one_fraction": 0.016666666666666666
+        }
+      }
+    },
+    "criterion_weighted_qwk": {
+      "TR": 0.9514861949232823,
+      "CC": 0.9680808544338931,
+      "LR": 0.9388442448593712,
+      "GRA": 0.9678309565893316
+    }
+  },
+  "E21_calibration": {
+    "claude_api_medium": {
+      "n": 24,
+      "criterion_mae": 0.4270833333333333,
+      "criterion_bias": -0.3333333333333333,
+      "raw_mean_mae": 0.4270833333333333,
+      "criterion_within_half": 0.8020833333333334,
+      "criterion_error_at_least_one": 19,
+      "by_criterion": {
+        "TR": {
+          "mae": 0.4583333333333333,
+          "bias": -0.375,
+          "qwk": 0.9553719008264463
+        },
+        "CC": {
+          "mae": 0.3333333333333333,
+          "bias": -0.2916666666666667,
+          "qwk": 0.9695334814344653
+        },
+        "LR": {
+          "mae": 0.5416666666666666,
+          "bias": -0.375,
+          "qwk": 0.9509803921568627
+        },
+        "GRA": {
+          "mae": 0.375,
+          "bias": -0.2916666666666667,
+          "qwk": 0.9777220829852409
+        }
+      },
+      "naturalness_exact_matches": 20,
+      "forced_reference_count": 2,
+      "forced_reference_detected": 0
+    },
+    "claude_gui_high": {
+      "n": 24,
+      "criterion_mae": 0.3802083333333333,
+      "criterion_bias": -0.18229166666666666,
+      "raw_mean_mae": 0.3697916666666667,
+      "criterion_within_half": 0.8020833333333334,
+      "criterion_error_at_least_one": 19,
+      "by_criterion": {
+        "TR": {
+          "mae": 0.375,
+          "bias": -0.16666666666666666,
+          "qwk": 0.9665205261060184
+        },
+        "CC": {
+          "mae": 0.375,
+          "bias": -0.25,
+          "qwk": 0.9668754644866758
+        },
+        "LR": {
+          "mae": 0.4583333333333333,
+          "bias": -0.20833333333333334,
+          "qwk": 0.9558823529411765
+        },
+        "GRA": {
+          "mae": 0.3125,
+          "bias": -0.10416666666666667,
+          "qwk": 0.9767184035476718
+        }
+      },
+      "naturalness_exact_matches": 15,
+      "forced_reference_count": 2,
+      "forced_reference_detected": 0
+    },
+    "gemini_high": {
+      "n": 24,
+      "criterion_mae": 0.2708333333333333,
+      "criterion_bias": -0.15625,
+      "raw_mean_mae": 0.25,
+      "criterion_within_half": 0.9479166666666666,
+      "criterion_error_at_least_one": 5,
+      "by_criterion": {
+        "TR": {
+          "mae": 0.16666666666666666,
+          "bias": -0.08333333333333333,
+          "qwk": 0.9908571428571429
+        },
+        "CC": {
+          "mae": 0.2708333333333333,
+          "bias": -0.10416666666666667,
+          "qwk": 0.984468339307049
+        },
+        "LR": {
+          "mae": 0.4375,
+          "bias": -0.2708333333333333,
+          "qwk": 0.9660818713450292
+        },
+        "GRA": {
+          "mae": 0.20833333333333334,
+          "bias": -0.16666666666666666,
+          "qwk": 0.9874378434964669
+        }
+      },
+      "naturalness_exact_matches": 18,
+      "forced_reference_count": 2,
+      "forced_reference_detected": 1
+    }
+  },
+  "referral_check": {
+    "n": 24,
+    "referred": 1,
+    "below_threshold": 23,
+    "below_threshold_with_gemini_trait_gap_at_least_one": 4
+  }
+}

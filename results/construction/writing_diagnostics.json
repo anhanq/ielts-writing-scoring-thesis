@@ -1,0 +1,322 @@
+{
+  "style": [
+    {
+      "band": "3.0–5.5",
+      "source": "Kaggle A",
+      "essays": "102",
+      "median_words": "275.5",
+      "median_words_per_span": "21.1",
+      "median_repeat_percent": "2.0"
+    },
+    {
+      "band": "3.0–5.5",
+      "source": "Synthetic B",
+      "essays": "102",
+      "median_words": "291.0",
+      "median_words_per_span": "14.4",
+      "median_repeat_percent": "0.0"
+    },
+    {
+      "band": "3.0–5.5",
+      "source": "Seed learners",
+      "essays": "107",
+      "median_words": "258.0",
+      "median_words_per_span": "19.4",
+      "median_repeat_percent": "1.7"
+    },
+    {
+      "band": "6.0–6.5",
+      "source": "Kaggle A",
+      "essays": "191",
+      "median_words": "298.0",
+      "median_words_per_span": "19.8",
+      "median_repeat_percent": "2.0"
+    },
+    {
+      "band": "6.0–6.5",
+      "source": "Synthetic B",
+      "essays": "191",
+      "median_words": "296.0",
+      "median_words_per_span": "14.4",
+      "median_repeat_percent": "0.3"
+    },
+    {
+      "band": "6.0–6.5",
+      "source": "Seed learners",
+      "essays": "119",
+      "median_words": "272.0",
+      "median_words_per_span": "20.7",
+      "median_repeat_percent": "1.9"
+    },
+    {
+      "band": "7.0–7.5",
+      "source": "Kaggle A",
+      "essays": "156",
+      "median_words": "305.0",
+      "median_words_per_span": "21.4",
+      "median_repeat_percent": "2.3"
+    },
+    {
+      "band": "7.0–7.5",
+      "source": "Synthetic B",
+      "essays": "156",
+      "median_words": "300.0",
+      "median_words_per_span": "15.8",
+      "median_repeat_percent": "0.0"
+    },
+    {
+      "band": "7.0–7.5",
+      "source": "Seed learners",
+      "essays": "39",
+      "median_words": "295.0",
+      "median_words_per_span": "23.4",
+      "median_repeat_percent": "1.7"
+    },
+    {
+      "band": "8.0–9.0",
+      "source": "Kaggle A",
+      "essays": "92",
+      "median_words": "321.0",
+      "median_words_per_span": "21.9",
+      "median_repeat_percent": "1.7"
+    },
+    {
+      "band": "8.0–9.0",
+      "source": "Synthetic B",
+      "essays": "92",
+      "median_words": "299.5",
+      "median_words_per_span": "19.2",
+      "median_repeat_percent": "0.0"
+    },
+    {
+      "band": "8.0–9.0",
+      "source": "Seed learners",
+      "essays": "1",
+      "median_words": "318.0",
+      "median_words_per_span": "24.5",
+      "median_repeat_percent": "4.1"
+    }
+  ],
+  "overlap": [
+    {
+      "band": "3.0–5.5",
+      "source": "Kaggle A",
+      "essays": "102",
+      "pairs": "5103",
+      "mean_trigram_overlap_percent": "0.161",
+      "essays_with_modal_pattern": "0"
+    },
+    {
+      "band": "3.0–5.5",
+      "source": "Synthetic B",
+      "essays": "102",
+      "pairs": "5141",
+      "mean_trigram_overlap_percent": "0.186",
+      "essays_with_modal_pattern": "7"
+    },
+    {
+      "band": "3.0–5.5",
+      "source": "Seed learners",
+      "essays": "107",
+      "pairs": "5564",
+      "mean_trigram_overlap_percent": "0.191",
+      "essays_with_modal_pattern": "0"
+    },
+    {
+      "band": "6.0–6.5",
+      "source": "Kaggle A",
+      "essays": "191",
+      "pairs": "18021",
+      "mean_trigram_overlap_percent": "0.201",
+      "essays_with_modal_pattern": "0"
+    },
+    {
+      "band": "6.0–6.5",
+      "source": "Synthetic B",
+      "essays": "191",
+      "pairs": "18008",
+      "mean_trigram_overlap_percent": "0.280",
+      "essays_with_modal_pattern": "3"
+    },
+    {
+      "band": "6.0–6.5",
+      "source": "Seed learners",
+      "essays": "119",
+      "pairs": "6394",
+      "mean_trigram_overlap_percent": "0.312",
+      "essays_with_modal_pattern": "0"
+    },
+    {
+      "band": "7.0–7.5",
+      "source": "Kaggle A",
+      "essays": "156",
+      "pairs": "11991",
+      "mean_trigram_overlap_percent": "0.207",
+      "essays_with_modal_pattern": "0"
+    },
+    {
+      "band": "7.0–7.5",
+      "source": "Synthetic B",
+      "essays": "156",
+      "pairs": "11900",
+      "mean_trigram_overlap_percent": "0.235",
+      "essays_with_modal_pattern": "1"
+    },
+    {
+      "band": "7.0–7.5",
+      "source": "Seed learners",
+      "essays": "39",
+      "pairs": "711",
+      "mean_trigram_overlap_percent": "0.275",
+      "essays_with_modal_pattern": "0"
+    },
+    {
+      "band": "8.0–9.0",
+      "source": "Kaggle A",
+      "essays": "92",
+      "pairs": "4177",
+      "mean_trigram_overlap_percent": "0.187",
+      "essays_with_modal_pattern": "0"
+    },
+    {
+      "band": "8.0–9.0",
+      "source": "Synthetic B",
+      "essays": "92",
+      "pairs": "4147",
+      "mean_trigram_overlap_percent": "0.132",
+      "essays_with_modal_pattern": "0"
+    },
+    {
+      "band": "8.0–9.0",
+      "source": "Seed learners",
+      "essays": "1",
+      "pairs": "0",
+      "mean_trigram_overlap_percent": "NA",
+      "essays_with_modal_pattern": "0"
+    }
+  ],
+  "source_discrimination": [
+    {
+      "band": "3.0–5.5",
+      "kaggle": "102",
+      "synthetic": "102",
+      "out_of_fold_auc": "0.918"
+    },
+    {
+      "band": "6.0–6.5",
+      "kaggle": "191",
+      "synthetic": "191",
+      "out_of_fold_auc": "0.961"
+    },
+    {
+      "band": "7.0–7.5",
+      "kaggle": "156",
+      "synthetic": "156",
+      "out_of_fold_auc": "0.975"
+    },
+    {
+      "band": "8.0–9.0",
+      "kaggle": "92",
+      "synthetic": "92",
+      "out_of_fold_auc": "0.981"
+    }
+  ],
+  "error_marker": [
+    {
+      "band": "3.0–5.5",
+      "source": "Kaggle",
+      "essays": "102",
+      "modal": "0",
+      "mass_noun": "3",
+      "agreement": "0"
+    },
+    {
+      "band": "3.0–5.5",
+      "source": "Synthetic",
+      "essays": "102",
+      "modal": "7",
+      "mass_noun": "11",
+      "agreement": "2"
+    },
+    {
+      "band": "3.0–5.5",
+      "source": "Seed learner",
+      "essays": "107",
+      "modal": "0",
+      "mass_noun": "2",
+      "agreement": "0"
+    },
+    {
+      "band": "6.0–6.5",
+      "source": "Kaggle",
+      "essays": "191",
+      "modal": "0",
+      "mass_noun": "5",
+      "agreement": "0"
+    },
+    {
+      "band": "6.0–6.5",
+      "source": "Synthetic",
+      "essays": "191",
+      "modal": "3",
+      "mass_noun": "22",
+      "agreement": "2"
+    },
+    {
+      "band": "6.0–6.5",
+      "source": "Seed learner",
+      "essays": "119",
+      "modal": "0",
+      "mass_noun": "3",
+      "agreement": "0"
+    },
+    {
+      "band": "7.0–7.5",
+      "source": "Kaggle",
+      "essays": "156",
+      "modal": "0",
+      "mass_noun": "5",
+      "agreement": "0"
+    },
+    {
+      "band": "7.0–7.5",
+      "source": "Synthetic",
+      "essays": "156",
+      "modal": "1",
+      "mass_noun": "10",
+      "agreement": "0"
+    },
+    {
+      "band": "7.0–7.5",
+      "source": "Seed learner",
+      "essays": "39",
+      "modal": "0",
+      "mass_noun": "0",
+      "agreement": "0"
+    },
+    {
+      "band": "8.0–9.0",
+      "source": "Kaggle",
+      "essays": "92",
+      "modal": "0",
+      "mass_noun": "0",
+      "agreement": "0"
+    },
+    {
+      "band": "8.0–9.0",
+      "source": "Synthetic",
+      "essays": "92",
+      "modal": "0",
+      "mass_noun": "2",
+      "agreement": "0"
+    },
+    {
+      "band": "8.0–9.0",
+      "source": "Seed learner",
+      "essays": "1",
+      "modal": "0",
+      "mass_noun": "0",
+      "agreement": "0"
+    }
+  ]
+}

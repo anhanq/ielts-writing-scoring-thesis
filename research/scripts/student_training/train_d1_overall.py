@@ -204,9 +204,10 @@ def main():
     p.add_argument("--mode", choices=("smoke", "full"), required=True)
     p.add_argument("--inputs", type=Path)
     p.add_argument("--key", type=Path)
+    p.add_argument("--seed", type=int, default=42)
     p.add_argument("--sampling-reference", type=Path, help="Frozen B train.jsonl for the C resampling experiment")
     args = p.parse_args()
-    args.epochs, args.seed, args.batch_size, args.max_length = 3, 42, 1, 1152
+    args.epochs, args.batch_size, args.max_length = 3, 1, 1152
     args.accumulation = 1 if args.mode == "smoke" else 16
     args.lr, args.compact_final, args.allow_cpu = 1e-4, True, False
     args.compute_dtype, args.measure_training = torch.float16, True
