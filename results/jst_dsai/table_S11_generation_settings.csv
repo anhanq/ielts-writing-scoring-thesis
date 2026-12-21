@@ -1,0 +1,8 @@
+Phase,Request model,Reasoning effort,Temperature,Top-p,Max output tokens,First recorded UTC request,Last recorded UTC request
+Earlier generation runs,gpt-6.1-sol,high,omitted,omitted,8192,2026-10-29,2026-11-21
+Earlier generation runs,gpt-6.1-sol,medium,omitted,omitted,8192,2026-10-08,2026-10-16
+Earlier generation runs,grok-4.7,high,omitted,omitted,8192,2026-11-13,2026-11-19
+Earlier generation runs,qwen3.8-flash,xhigh,omitted,omitted,16384,2026-11-12,2026-11-12
+Earlier generation runs,qwen3.8-max-0902,xhigh,omitted,omitted,16384,2026-11-12,2026-11-19
+Production batches,gpt-6.1-sol,high,omitted,omitted,8192,2026-11-23,2026-11-23
+Production batches,qwen3.8-max-0902,xhigh,omitted,omitted,16384,2026-11-19,2026-11-23

@@ -9,6 +9,7 @@ This repository accompanies a study of synthetic essays for automated essay scor
 | Evidence for a result in the thesis | [Guide to Chapters 4–5 and Appendix A](docs/evidence.md) |
 | Construction and scoring results | [Construction](results/construction/), [generation pilots](results/generation/pilots.json), [scorer calibration](results/scoring/calibration.json) |
 | Four models on all three training arms | [MAE, QWK and bias](results/training/model_scores.csv), [paired Cambridge comparisons](results/training/paired_mae.json) |
+| JST DSAI follow-up analyses | [Aggregate results and supplementary tables](results/jst_dsai/), [ModernBERT notebooks](notebooks/followups/) |
 | The training workflows | [Four primary notebooks](notebooks/overall/), [secondary and pilot notebooks](notebooks/followups/) |
 | The research implementation | [Code by stage of the study](research/README.md), [feature annotation](research/scripts/ielts_writing_seed/), [generation and scoring](research/scripts/synthetic_generation/), [production batches](research/scripts/mass/), [training](research/scripts/student_training/), [analysis](research/thesis/scripts/) |
 
